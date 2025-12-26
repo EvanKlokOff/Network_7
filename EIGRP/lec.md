@@ -1,4 +1,5 @@
-# EIGRP
+# [EIGRP](https://habr.com/ru/articles/420667/)
+[ещё одна статья про EIGRP](https://linkmeup.gitbook.io/sdsm/6.-dinamic-routing/02-eigrp)
 ## Динамическая маршрутизация
 ![alt text](image.png)
 
